@@ -32,7 +32,7 @@ extern BOOL applySettingsFlag;
 /*----------------------------------------------------------------------------*/
 
 
-void getAttributes(const char *paramName[], const unsigned int paramCount, money_trace_spans *timeSpan, param_t **attr, int *retAttrCount, WDMP_STATUS *retStatus)
+void getAttributes(char *paramName[], const unsigned int paramCount, money_trace_spans *timeSpan, param_t **attr, int *retAttrCount, WDMP_STATUS *retStatus)
 {
 	int cnt1=0,cnt2=0, ret = -1, index = 0,error = 0, compCount=0, count =0, i= 0;
 	char parameterName[MAX_PARAMETERNAME_LEN] = {'\0'};

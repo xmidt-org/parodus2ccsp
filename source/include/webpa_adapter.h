@@ -129,7 +129,7 @@ void getValues(const char *paramName[], const unsigned int paramCount, int index
  * @param[out] retValCount Number of parameters returned from stack
  * @param[out] retStatus Returns status
  */
-void getAttributes(const char *paramName[], const unsigned int paramCount, money_trace_spans *timeSpan, param_t **attr, int *retAttrCount, WDMP_STATUS *retStatus);
+void getAttributes(char *paramName[], const unsigned int paramCount, money_trace_spans *timeSpan, param_t **attr, int *retAttrCount, WDMP_STATUS *retStatus);
 
 /**
  * @brief setValues interface sets the parameter value.
